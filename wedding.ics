@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Joyal & Roicy//Wedding Invitation//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:joyal-roicy-wedding-20270110@invite
+DTSTAMP:20261130T000000Z
+DTSTART:20270110T060000Z
+DTEND:20270110T100000Z
+SUMMARY:Wedding of Joyal & Roicy
+LOCATION:Little Flower Church\, Kavaraparambu\, Angamaly\, Kerala
+DESCRIPTION:Holy Matrimony at Little Flower Church\, Kavaraparambu (11:30 AM)\, followed by the reception at Parish Hall\, Kavaraparambu. Map: https://maps.app.goo.gl/ELn8NEVazFfqP6Dv8
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Joyal & Roicy's wedding is tomorrow!
+END:VALARM
+END:VEVENT
+END:VCALENDAR
